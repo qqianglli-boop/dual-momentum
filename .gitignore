@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (core data — excluded)
+*.csv
+*.xlsx
+*.pkl
+*.json
+*.EBK
+
+# Output
+*.mp3
+*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
