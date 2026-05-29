@@ -2,9 +2,9 @@
 
 [English](#english) | [中文](#中文)
 
-> A 10-year evolution of a dual momentum + volatility-weighted stock strategy for the A-share market — from a rough idea to a production-grade decision engine, with every dead end and breakthrough documented.
+> A 10-month evolution of a dual momentum + volatility-weighted stock strategy for the A-share market — from a rough idea to a production-grade decision engine, with every dead end and breakthrough documented.
 >
-> 一个 A 股双重动量 + 波动率倒数加权策略的十年演进历程——从粗糙想法到生产级决策引擎，每一次死胡同和突破都被记录。
+> 一个 A 股双重动量 + 波动率倒数加权策略的十个月演进历程——从粗糙想法到生产级决策引擎，每一次死胡同和突破都被记录。
 
 ---
 
@@ -25,7 +25,7 @@ Weight = 1 / Volatility(26W)  ⟶  Inverse-vol weighting
 Trade  = Target Shares = (Total × Weight) / Price  ⟶  Round to 100-share lots
 ```
 
-### Why This Matters (For FDE / AI×Industry)
+### Why This Matters
 
 This project is not about the strategy returns — and certainly not an endorsement to trade it. **While the dual momentum strategy has shown respectable long-term annualized returns on the institutionally-endorsed stock universe, its drawdowns are severe and should not be underestimated.** This project exists to document the journey of quantifying trading decisions with AI assistance and the insights gained along the way.
 
@@ -101,7 +101,7 @@ The engine will:
 3. **波动率倒数加权**：按 26 周收益率波动率的倒数分配资金
 4. **周度调仓**：每周五重新计算并再平衡
 
-### 为什么这个项目重要（对 FDE / AI×产业）
+### 为什么这个项目重要
 
 这个项目的价值不在策略收益率，也绝非推荐使用该策略。**双重动量策略在机构认可股票池上的长期年化表现是可观的，但策略本身的回撤也是非常厉害的！** 本项目无意引导使用本策略，核心在于展示在 AI 辅助下，将交易决策进行量化、系统化的完整历程及从中得到的相关启示。
 
